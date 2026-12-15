@@ -1,78 +1,93 @@
 {
-  "version": "6.2.2",
-  "notes": "6.2.2 发布提速更新（在 6.2.1 基础上优化完本发布速度）\n1. 完本发布大幅提速：取消每章发布前「查是否已发」的15秒等待（重复章番茄界面会提示），每章从约53秒降到约21秒，提速约60%，300章可省约2.5小时。\n2. 草稿编辑器引导层关闭改成快速判断，不再空等超时。\n3. 保留 6.2.1 全部修复：不同人短对话正确分段（「桂香。」「嗯。」不拼段）、「？！」不拆、提示语+对话不拆、同一人对话合并、审稿提示词名放宽含「包包内部」即可、榜单提速、乱码兜底。\n功能与 6.2.1 一致，皇叔流程保留。\n使用：解压到任意文件夹，双击「包包AI写作助手.exe」。装好后用同一授权码在软件内激活，一码一机、永久有效。\n⚠ 升级后请从托盘右键「完全退出」再重新打开软件，新功能才会生效。",
-  "sha256": "7a58edf480b8c64f3715639eb0ac1fc77165584f3c37b351aa4d04c31fb35eae",
-  "size": 14038954,
+  "version": "7.7",
+  "notes": "v7.7 更新\n1. 修复投稿页顶部「正在发布」提示条挡住按钮、导致点不了按键的问题（提示条改为点击穿透）。\n2. 新增启动时自动静默检查新版本：打开软件 6 秒后自动检查，发现新版本时「检查更新」按钮高亮提示，不弹窗打扰。\n3. 包含 v7.6 矩阵看板修复：所有在架书都能刷出数据（不再只刷已有数据的书）。\n4. 包含 v7.5 番茄下载修复：内置引擎下载完成后正确入库，不再只能下载 10 章。",
+  "sha256": "161b76f2960f0190ab08f29158fc0d9659f01e11a6f44816ce4184e361901aa6",
+  "size": 21983481,
   "parts": [
     {
-      "file": "update_622.z01",
-      "sha256": "7a58edf480b8c64f3715639eb0ac1fc77165584f3c37b351aa4d04c31fb35eae",
-      "size": 14038954
+      "file": "update.z01",
+      "sha256": "bc51a0b523531c17083ab2b36ad1eb024dfea9a43c6e2f364cbe33e91db6b2e2",
+      "size": 16777216
+    },
+    {
+      "file": "update.z02",
+      "sha256": "6198288356412a231d9fb22249515dc39830aecc6b6c188e3a1548cf4403b7d4",
+      "size": 5206265
     }
   ],
   "removed": [],
   "full": {
-    "sha256": "7a58edf480b8c64f3715639eb0ac1fc77165584f3c37b351aa4d04c31fb35eae",
-    "size": 14038954,
+    "sha256": "161b76f2960f0190ab08f29158fc0d9659f01e11a6f44816ce4184e361901aa6",
+    "size": 21983481,
     "parts": [
       {
-        "file": "full_622.z01",
-        "sha256": "7a58edf480b8c64f3715639eb0ac1fc77165584f3c37b351aa4d04c31fb35eae",
-        "size": 14038954
+        "file": "full.z01",
+        "sha256": "bc51a0b523531c17083ab2b36ad1eb024dfea9a43c6e2f364cbe33e91db6b2e2",
+        "size": 16777216
+      },
+      {
+        "file": "full.z02",
+        "sha256": "6198288356412a231d9fb22249515dc39830aecc6b6c188e3a1548cf4403b7d4",
+        "size": 5206265
       }
     ]
   },
   "min_version": "2.7.1",
   "bridge": {
-    "sha256": "ebb91b8fa2f5bc4a73bb2ffd03ee8a9d13168fe09ec07579e502955c6a55a34f",
-    "size": 147527680,
+    "sha256": "6ef9da8fff1fa6a23a67f30cc6aa5444f5024efe761327ab848898d1adf72097",
+    "size": 154543877,
     "parts": [
       {
-        "file": "bridge_622.z01",
-        "sha256": "7dd7eaee01fba9d3faa61d7dc04ea19b6de0ae41902168597f4117318a1d4754",
+        "file": "bridge.z01",
+        "sha256": "a5eb4a5dc154e37223c09d4d97010fd5ac49ca4647e115b36dbdda4cdd0baf57",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z02",
-        "sha256": "5af1e3caf527eb05329cc336d7fe9a5a50c527a7962f667f034dc753a8bf0784",
+        "file": "bridge.z02",
+        "sha256": "26e031cdd9e6404b481a764d8d3a85dfab9d49334f819ab1af7cdab3bc5840c4",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z03",
-        "sha256": "747389fe07d3a2a482afe6ce90268d31a69b446d8a972c5e0fc969d4372b8de5",
+        "file": "bridge.z03",
+        "sha256": "fe4c4e4429b8ee9dca32ff17c7bea866fe04746adea4ef2b1ffdef98f8c2ef4b",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z04",
-        "sha256": "5aa8ee7db5af1a3254b7bcba1ca55997b99f9b45fa0c3714532de95b7d396490",
+        "file": "bridge.z04",
+        "sha256": "3ff66f3adcdf5d168eb2d3d5a1a46e9b138971daa7f623ecc2bb41065c0f5047",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z05",
-        "sha256": "97b64f21455d23286c2f78c5c2318526653ce403572a5f77f7ac0a282924c5c7",
+        "file": "bridge.z05",
+        "sha256": "deb2c3c8c56e26f6bd28dfb51cb955c1bbebf7542d592f76dd98eef9720fff99",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z06",
-        "sha256": "99945a857923020eb7ffa8eafdfe8e672ff83e75006ebaf815bd5f5465e46d2b",
+        "file": "bridge.z06",
+        "sha256": "847733428f52a8f9e59342f27d22f93530a5710438139803080f73f6296b7277",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z07",
-        "sha256": "cf5b50c8c7e0dc43bf8729f8aebcf6c042ec16753d03f0c5079bf35440e82cbf",
+        "file": "bridge.z07",
+        "sha256": "31889ec0508f8bcf11c32b11db5e7014ef7d8c02c24ab2a162f974ee3a715073",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z08",
-        "sha256": "4477fbc65b01660141e6cd977481c89e63b4385442e63a0a1ddeaf64c17d1faa",
+        "file": "bridge.z08",
+        "sha256": "5c7a90e94f2611f77ee296972b9792ff43909f725ba860689e4d537bc08ad2eb",
         "size": 16777216
       },
       {
-        "file": "bridge_622.z09",
-        "sha256": "313c690316ea87c305f6ceefa813aa65ec621ba69767b29ae1320092de620c48",
-        "size": 13309952
+        "file": "bridge.z09",
+        "sha256": "87608174f9597ec2d5bd38baa2f14f8f0f9ddab496b8c3e4ff87db87ce998a6d",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z10",
+        "sha256": "df1dba3c9ec4fca5960daaa61482be02956ec4537ea3444b1223386b87707cc1",
+        "size": 3548933
       }
     ]
   },
-  "sig": "jnm2RpGEegv2DfKZ1H8kSVSEr8or4EqT8DSD+CYgNosiwPy1VKeudBsC2GSajO6uax39jfT2MVmDKpB7QNfcBw=="
+  "sig": "n0k4p85r59pMmOopo6v9n49KwbAx4lToER8QrNV+sQzAYFBc30AM9uXOhtlMh6cO8D+HuV9rlqOFOElNQHpxAw=="
 }
