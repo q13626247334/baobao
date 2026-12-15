@@ -1,93 +1,37 @@
 {
   "version": "7.7",
   "notes": "v7.7 更新\n1. 修复投稿页顶部「正在发布」提示条挡住按钮、导致点不了按键的问题（提示条改为点击穿透）。\n2. 新增启动时自动静默检查新版本：打开软件 6 秒后自动检查，发现新版本时「检查更新」按钮高亮提示，不弹窗打扰。\n3. 包含 v7.6 矩阵看板修复：所有在架书都能刷出数据（不再只刷已有数据的书）。\n4. 包含 v7.5 番茄下载修复：内置引擎下载完成后正确入库，不再只能下载 10 章。",
-  "sha256": "161b76f2960f0190ab08f29158fc0d9659f01e11a6f44816ce4184e361901aa6",
-  "size": 21983481,
+  "sha256": "c0a8dece100d30b15c11b7c374450856890474789e63150857224acde6a8f942",
+  "size": 21983555,
   "parts": [
     {
       "file": "update.z01",
-      "sha256": "bc51a0b523531c17083ab2b36ad1eb024dfea9a43c6e2f364cbe33e91db6b2e2",
+      "sha256": "a27b98dbb70100761b1ec95bd41b02e2c3bb13909694a84cab34e8ff19202f1b",
       "size": 16777216
     },
     {
       "file": "update.z02",
-      "sha256": "6198288356412a231d9fb22249515dc39830aecc6b6c188e3a1548cf4403b7d4",
-      "size": 5206265
+      "sha256": "54aa376137fa90611c833ee206c30ba9184b34b55353ea123a48b125cf842843",
+      "size": 5206339
     }
   ],
   "removed": [],
   "full": {
-    "sha256": "161b76f2960f0190ab08f29158fc0d9659f01e11a6f44816ce4184e361901aa6",
-    "size": 21983481,
+    "sha256": "c0a8dece100d30b15c11b7c374450856890474789e63150857224acde6a8f942",
+    "size": 21983555,
     "parts": [
       {
         "file": "full.z01",
-        "sha256": "bc51a0b523531c17083ab2b36ad1eb024dfea9a43c6e2f364cbe33e91db6b2e2",
+        "sha256": "a27b98dbb70100761b1ec95bd41b02e2c3bb13909694a84cab34e8ff19202f1b",
         "size": 16777216
       },
       {
         "file": "full.z02",
-        "sha256": "6198288356412a231d9fb22249515dc39830aecc6b6c188e3a1548cf4403b7d4",
-        "size": 5206265
+        "sha256": "54aa376137fa90611c833ee206c30ba9184b34b55353ea123a48b125cf842843",
+        "size": 5206339
       }
     ]
   },
   "min_version": "2.7.1",
-  "bridge": {
-    "sha256": "6ef9da8fff1fa6a23a67f30cc6aa5444f5024efe761327ab848898d1adf72097",
-    "size": 154543877,
-    "parts": [
-      {
-        "file": "bridge.z01",
-        "sha256": "a5eb4a5dc154e37223c09d4d97010fd5ac49ca4647e115b36dbdda4cdd0baf57",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z02",
-        "sha256": "26e031cdd9e6404b481a764d8d3a85dfab9d49334f819ab1af7cdab3bc5840c4",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z03",
-        "sha256": "fe4c4e4429b8ee9dca32ff17c7bea866fe04746adea4ef2b1ffdef98f8c2ef4b",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z04",
-        "sha256": "3ff66f3adcdf5d168eb2d3d5a1a46e9b138971daa7f623ecc2bb41065c0f5047",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z05",
-        "sha256": "deb2c3c8c56e26f6bd28dfb51cb955c1bbebf7542d592f76dd98eef9720fff99",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z06",
-        "sha256": "847733428f52a8f9e59342f27d22f93530a5710438139803080f73f6296b7277",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z07",
-        "sha256": "31889ec0508f8bcf11c32b11db5e7014ef7d8c02c24ab2a162f974ee3a715073",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z08",
-        "sha256": "5c7a90e94f2611f77ee296972b9792ff43909f725ba860689e4d537bc08ad2eb",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z09",
-        "sha256": "87608174f9597ec2d5bd38baa2f14f8f0f9ddab496b8c3e4ff87db87ce998a6d",
-        "size": 16777216
-      },
-      {
-        "file": "bridge.z10",
-        "sha256": "df1dba3c9ec4fca5960daaa61482be02956ec4537ea3444b1223386b87707cc1",
-        "size": 3548933
-      }
-    ]
-  },
-  "sig": "n0k4p85r59pMmOopo6v9n49KwbAx4lToER8QrNV+sQzAYFBc30AM9uXOhtlMh6cO8D+HuV9rlqOFOElNQHpxAw=="
+  "sig": "d4eCsbU0CzCt82LgrwAzcl9zZkaAPr5r/mKS6EgwrsdLeDn81zYpTyLyIs8GBj2T4r8ZYp/PRYXT1LjE/zOjBQ=="
 }
