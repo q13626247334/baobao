@@ -1,6 +1,6 @@
 {
   "version": "7.8",
-  "notes": "v7.8 更新\n1. 根修矩阵看板「刷新只有第一个账号在抓」：多账号现在排队逐个补数据，一个都不丢。\n2. 上一版 7.7 的全部修复都包含：番茄下载 10 章根修、矩阵看板所有在架书补数据、右下角小横幅不挡按钮、启动自动检查更新。",
+  "notes": "",
   "sha256": "5142ebebec94cba23e021491ff6e1f7e242884e49bccaa7f5e23de21777481fd",
   "size": 21983611,
   "parts": [
@@ -34,8 +34,8 @@
   },
   "min_version": "2.7.1",
   "bridge": {
-    "sha256": "0873bc33d85617c8f73098e209d6bb3a22366d82bb490ecccd1d132b278bac59",
-    "size": 168952625,
+    "sha256": "16bb772cc3efe25507ae718c9c79f55fb0f2d453f8e423d90b825184f55ea8d6",
+    "size": 196645668,
     "parts": [
       {
         "file": "bridge.z01",
@@ -49,48 +49,53 @@
       },
       {
         "file": "bridge.z03",
-        "sha256": "286d7e7f8620326de66b27a4a23908334b123841001ccc371406f7023f5fbde9",
+        "sha256": "613ebf7b2935b425da8b3d686f8c35cd70ac0f37d6f97d30943cfd21c98028a0",
         "size": 16777216
       },
       {
         "file": "bridge.z04",
-        "sha256": "2dec1206ca5542ee953cda198cbdb73e0bd49fd95861b2aea1dfae5d90b2c0ac",
+        "sha256": "e1d27660fb45af4e861d989edb6ece5d01e648c31ef7c4112c079787771480f1",
         "size": 16777216
       },
       {
         "file": "bridge.z05",
-        "sha256": "bc7ed7dd2c2d6fb93147fae4d27ffe3155dd2c88c5ea80c910bf028e43d33560",
+        "sha256": "aaa501952af3ddbf61334896bba68d000da5cdcc75142ea8bfc1936a84ad719e",
         "size": 16777216
       },
       {
         "file": "bridge.z06",
-        "sha256": "34c59223c005a1558b35e4b46c2b7f5baf81f91148f940450fd2e05e09dd3dbd",
+        "sha256": "b50683023e26db517313bfae9cac97195e6511d4e318efd0941228d1bce19956",
         "size": 16777216
       },
       {
         "file": "bridge.z07",
-        "sha256": "c50a97a5afd38634746179eee9d50280b4a2713a8d460c0ed53b75bf65e3fcee",
+        "sha256": "b12284ca72f91ef14448883a2e1299b8fa43a65a04046878fc023aff661b0625",
         "size": 16777216
       },
       {
         "file": "bridge.z08",
-        "sha256": "0dde5525d09f760a6d9a895d81cd2cd5e7e2641c466ecc7a1d4fb0b19461411a",
+        "sha256": "21a0abdffe86d9e2b1e256021da886f2d9aa3c0b25d921e39b59c4a02b6d79c0",
         "size": 16777216
       },
       {
         "file": "bridge.z09",
-        "sha256": "c0c49879e1b8ab2c74984e8710a26981ed9ee8421ef9d1fdb671b23fb4e8d006",
+        "sha256": "49b450c66db3b477c87da885505e17e6c5ae989c8327cf46366e874fcec15c71",
         "size": 16777216
       },
       {
         "file": "bridge.z10",
-        "sha256": "56cd77c0a46c1687feaece008b41fbe4cfe69bcfdee8759c8b3d4d1b22c5627b",
+        "sha256": "f0dba0f743eaa3efc1f37d4bc36691284881d2a32fd0b00723b1e1bc773c6d32",
         "size": 16777216
       },
       {
         "file": "bridge.z11",
-        "sha256": "698ff3cf34fe130e54df6b399f0acb54547a94690a9f8c4a391816f5d9dd4424",
-        "size": 1180465
+        "sha256": "2939249b04412d029ef530e253800fd8bebe3cf8b229250d9bac7cd2ac556197",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z12",
+        "sha256": "47eeba08b34d2c5873aa6f3e215c171b352fda55a06ea73b186026ffe935e179",
+        "size": 12096292
       }
     ]
   },
