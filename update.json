@@ -1,37 +1,93 @@
 {
-  "version": "7.7",
-  "notes": "v7.7 更新\n1. 修复投稿页顶部「正在发布」提示条挡住按钮、导致点不了按键的问题（提示条改为点击穿透）。\n2. 新增启动时自动静默检查新版本：打开软件 6 秒后自动检查，发现新版本时「检查更新」按钮高亮提示，不弹窗打扰。\n3. 包含 v7.6 矩阵看板修复：所有在架书都能刷出数据（不再只刷已有数据的书）。\n4. 包含 v7.5 番茄下载修复：内置引擎下载完成后正确入库，不再只能下载 10 章。",
-  "sha256": "c0a8dece100d30b15c11b7c374450856890474789e63150857224acde6a8f942",
-  "size": 21983555,
+  "version": "7.8",
+  "notes": "v7.8 更新\n1. 根修矩阵看板「刷新只有第一个账号在抓」：多账号现在排队逐个补数据，一个都不丢。\n2. 上一版 7.7 的全部修复都包含：番茄下载 10 章根修、矩阵看板所有在架书补数据、右下角小横幅不挡按钮、启动自动检查更新。",
+  "sha256": "5142ebebec94cba23e021491ff6e1f7e242884e49bccaa7f5e23de21777481fd",
+  "size": 21983611,
   "parts": [
     {
       "file": "update.z01",
-      "sha256": "a27b98dbb70100761b1ec95bd41b02e2c3bb13909694a84cab34e8ff19202f1b",
+      "sha256": "08cb0b20b4159b43c39850dfe9049044d88da1a568c0c6a77d3fb3c708433705",
       "size": 16777216
     },
     {
       "file": "update.z02",
-      "sha256": "54aa376137fa90611c833ee206c30ba9184b34b55353ea123a48b125cf842843",
-      "size": 5206339
+      "sha256": "2ddc81ded14e05198ad604695aabf18b40c0eab5fbe0f30a73aa877211f5786c",
+      "size": 5206395
     }
   ],
   "removed": [],
   "full": {
-    "sha256": "c0a8dece100d30b15c11b7c374450856890474789e63150857224acde6a8f942",
-    "size": 21983555,
+    "sha256": "5142ebebec94cba23e021491ff6e1f7e242884e49bccaa7f5e23de21777481fd",
+    "size": 21983611,
     "parts": [
       {
         "file": "full.z01",
-        "sha256": "a27b98dbb70100761b1ec95bd41b02e2c3bb13909694a84cab34e8ff19202f1b",
+        "sha256": "08cb0b20b4159b43c39850dfe9049044d88da1a568c0c6a77d3fb3c708433705",
         "size": 16777216
       },
       {
         "file": "full.z02",
-        "sha256": "54aa376137fa90611c833ee206c30ba9184b34b55353ea123a48b125cf842843",
-        "size": 5206339
+        "sha256": "2ddc81ded14e05198ad604695aabf18b40c0eab5fbe0f30a73aa877211f5786c",
+        "size": 5206395
       }
     ]
   },
   "min_version": "2.7.1",
-  "sig": "d4eCsbU0CzCt82LgrwAzcl9zZkaAPr5r/mKS6EgwrsdLeDn81zYpTyLyIs8GBj2T4r8ZYp/PRYXT1LjE/zOjBQ=="
+  "bridge": {
+    "sha256": "e13283beb8222a467d992b3010041c4387e10d4bef1f8523eb25305c513b98cd",
+    "size": 161749142,
+    "parts": [
+      {
+        "file": "bridge.z01",
+        "sha256": "62fb488749c525e28f20955ff2d396521e9c8a9ea1dbdce9a3b1798f8b5acf1d",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z02",
+        "sha256": "2fb1e5d037d770442fe9baaf15680dc702fa541c7836f2e2883f8251416329d6",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z03",
+        "sha256": "4a30dce732951882bc3ba300105072a21aed313e8e0f8bc73a0b208cadc18f07",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z04",
+        "sha256": "eabc6607e0f4f9b538c831cdd1d452e32936a6aed269d1d89b7734d64eb5ae60",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z05",
+        "sha256": "3fc4d9bb557959cd58ed24bc0c68fb4df5fd0effd2f9e559296fde08db0f79c6",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z06",
+        "sha256": "c89f499c720705fdb41428280a49101d73a6855a58d334b519b5413be4e05038",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z07",
+        "sha256": "7f44f39c07bd91c04a11e9a7af50653288784ad75f538319aa07d8eeef321c05",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z08",
+        "sha256": "9fff47e02a59b8b00112fd66f4a90cda9332527cb4e21a19661c831cf20d81d8",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z09",
+        "sha256": "80dea61a14afbb915156b4c2ffa167eb3121b19365e93d5340a029193a29dd87",
+        "size": 16777216
+      },
+      {
+        "file": "bridge.z10",
+        "sha256": "91a796b0272ce2ff93041d5b44180f6d2c8c96a591665c189160345a555f16c1",
+        "size": 10754198
+      }
+    ]
+  },
+  "sig": "ahlGQ338ThnB1zISOD/acEbul84V8N/ZpiYAtHw/G9suoJZqCxSHqe7/wa1pactwLOKgRvE0fq707e6Opa7ODQ=="
 }
