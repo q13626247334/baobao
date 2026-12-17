@@ -1,0 +1,88 @@
+{
+  "version": "8.0",
+  "notes": "v8.0 BBP专属版 更新内容（2026-12-17）\n\n1. 修复点「发布没反应」：发布流程启动方式修正，点发布后能正常开始，不再卡住或反复提示。\n2. 修复上传章节失败：优化作品列表页进入方式和「下一步」按钮判断，上传章节更稳定。\n3. 修复全网搜索不可用：搜索前自动启动所需引擎。\n4. 检查章节更准确：不再把「第N章」标题、以及「那次」等正常用词误报为问题。\n5. 修复英文报错：发布失败提示改为中文，方便看清原因。\n6. 界面调整：发布进度与通知合并显示，文本模式对比度提升，按钮布局更整齐。\n7. 写完自动关机、上传完成自动关机：改为直接定时关机，不再弹窗询问；与「次日继续写」互斥，只能开一个。\n8. 签约提醒：在本软件发文发布完成后，自动把该账号的这本书加入签约提醒。\n9. 移除已废弃的「字数读完率数据收集」日志。\n10. 更新说明：这是独立版本，更新通道与旧版完全分开，旧版用户不会收到本更新提醒。\n\n你的书、账号、设置、投稿记录全部保留，不会丢失。",
+  "sha256": "bcf66b488e4081c603bda448171dab74ea6b7958d9dd48ba8d7f417edbb0a0db",
+  "size": 22483307,
+  "parts": [
+    {
+      "file": "update_bbp.z01",
+      "sha256": "1266729adf654983c421857dff7ba267aa7946e9d279e9b6ace02c3cf9d1c85a",
+      "size": 16777216
+    },
+    {
+      "file": "update_bbp.z02",
+      "sha256": "6a977900cc4a609dcedf7dc814fa16fd3085c465d15f5453693e1aaf5f8981ef",
+      "size": 5706091
+    }
+  ],
+  "removed": [],
+  "full": {
+    "sha256": "bcf66b488e4081c603bda448171dab74ea6b7958d9dd48ba8d7f417edbb0a0db",
+    "size": 22483307,
+    "parts": [
+      {
+        "file": "full_bbp.z01",
+        "sha256": "1266729adf654983c421857dff7ba267aa7946e9d279e9b6ace02c3cf9d1c85a",
+        "size": 16777216
+      },
+      {
+        "file": "full_bbp.z02",
+        "sha256": "6a977900cc4a609dcedf7dc814fa16fd3085c465d15f5453693e1aaf5f8981ef",
+        "size": 5706091
+      }
+    ]
+  },
+  "min_version": "2.7.1",
+  "bridge": {
+    "sha256": "5811f2f4cb0d60ce9f3ab34d1a9484032e59db9ea93738df17150ed17cda0736",
+    "size": 138450288,
+    "parts": [
+      {
+        "file": "bridge_bbp.z01",
+        "sha256": "0f70a2fac87b42b9d3a2887a88530c4cbfed7ef80747a7bcd3c625793c10544b",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z02",
+        "sha256": "d37fa48accdc268a00a808ceb925cef60db892ec41bd2bf646ca6a69c22f7024",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z03",
+        "sha256": "bf52c393be08da36ffc1b23a6f78b278b0dbc142868bcf43190bd7e4f8419f9b",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z04",
+        "sha256": "0ff288d0e3b3cc9d4590a2dfca61d6b71f4fe83935560ac6dbe3e2cd72fd86c1",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z05",
+        "sha256": "af6f485b5582583ce9ca9355d6087ceeabacc8c7f40e781638a0bd223f32df92",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z06",
+        "sha256": "6762bfc11de23df78a8d71aeaf5c0fffb60ee293794c83ffecbc2ec03bc94f6c",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z07",
+        "sha256": "bade8e47666351fce0fa6061c3fade0fdefbaf9073cd1953f494ce25e72cade9",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z08",
+        "sha256": "23bd9739f01b6f4ef159385ce4af447e07d34b183506415c38497ced29fd6a90",
+        "size": 16777216
+      },
+      {
+        "file": "bridge_bbp.z09",
+        "sha256": "fb2a2dc9e3310293fa110cbe5a9d080f662acba3fbf7c6589ffd08a23c033cf4",
+        "size": 4232560
+      }
+    ]
+  },
+  "sig": "ckNJtP4OKwaQ9WsmRN8nHKBE4pJqgV+KD+l/VhCD/w7JKNkT0bououaZQwowuJ1tJP4HfPjQpq27SuNJFNQEBA=="
+}
